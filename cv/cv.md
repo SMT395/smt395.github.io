@@ -24,7 +24,7 @@ header-includes:
 
 
 ### M.Sc. in Data Science  
-Université libre de Bruxelles (ULB), Faculty of Science (2024–)
+Université libre de Bruxelles (ULB), Faculty of Science (09.24–)
 
 - **Bayesian Inference with Fisher Information Divergence**  \
   Master’s dissertation on discretised Fisher-divergence-based posteriors for intractable discrete likelihoods.
@@ -32,18 +32,18 @@ Université libre de Bruxelles (ULB), Faculty of Science (2024–)
   Ensembling models and Domain Adversarial Neural Network on sEMG; ranked 2nd.
 
 ### M.Sc. and B.Sc. in Economics (M.Sc. Cum Laude)
-Solvay Brussels School of Economics and Management (2014–2021)
+Solvay Brussels School of Economics and Management (09.14–09.21)
 
 Minor: Statistics and Econometrics
 
-### Baccalauréat *Französisches Gymnasium zu Berlin* (2013) 
+### Baccalauréat *Französisches Gymnasium zu Berlin* (06.13) 
 
 ---
 
 ## Experience
 
 ### Machine Learning Research Engineer
-KU Leuven, Faculty of Bio-Engineering (cMACS) (2025–)
+KU Leuven, Faculty of Bio-Engineering (cMACS) (09.25–)
 
 - Owned ML development for an RGB plastic-identification system, combining YOLOv8-OBB detection with IVON-based probabilistic classifiers to complement spectral identification of dark and black plastics.
 - Achieved approximately 90% precision at 50% recall for polypropylene on the black-plastic evaluation set using confidence-based prediction selection; assessed sensitivity to polypropylene prevalence from 30% to 75%, tracking experiments in MLflow.
@@ -52,12 +52,12 @@ KU Leuven, Faculty of Bio-Engineering (cMACS) (2025–)
 - Built an inference web application and an S3/SQS workflow for processing uploaded images on a local workstation, with CI/CD to build and publish the application's Docker image.
 
 ### Senior Associate, Risk and Treasury Consulting  
-KPMG GmbH, Frankfurt (03/2024 – 10/2024)
+KPMG GmbH, Frankfurt (03.24 – 10.24)
 
 - Supported ECB-led interest-rate-risk inspections and implemented ALM / fund-transfer-pricing components for banking clients.
 
 ### Supervisory Analyst, Banking Supervision  
-European Central Bank, Frankfurt (09/2021 – 09/2023)
+European Central Bank, Frankfurt (09.21 – 09.23)
 
 - Owned and maintained the team’s supervisory dashboards and underlying Python–SQL analytics stack, ensuring continuity after senior technical lead departure.
 - Refactored and consolidated legacy reporting pipelines, standardising workflows used across supervisory missions.
